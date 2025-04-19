@@ -4,10 +4,11 @@
   "name": "Tickertape",
   "id": "heywesty-tickertape-panel",
   "info": {
-    "keywords": ["panel"],
-    "description": "",
+    "keywords": ["panel", "tickertape", "marquee"],
+    "description": "Tickertape panel for Grafana",
     "author": {
-      "name": "Heywesty"
+      "name": "Jack Westbrook",
+      "url": "https://heywesty.com"
     },
     "logos": {
       "small": "img/logo.svg",

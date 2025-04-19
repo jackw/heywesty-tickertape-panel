@@ -1,8 +1,9 @@
 import { PanelPlugin } from '@grafana/data';
-import { PanelOptions } from './types';
-import { TickerTapePanel } from './components/TickerTapePanel/TickerTapePanel';
 
-export const plugin = new PanelPlugin<PanelOptions>(TickerTapePanel).setPanelOptions((builder) => {
+import { TickerTapePanel } from './components/TickerTapePanel/TickerTapePanel';
+import { PanelOptions } from './types';
+
+export const plugin = new PanelPlugin<PanelOptions>(TickerTapePanel).useFieldConfig().setPanelOptions((builder) => {
   return builder
     .addRadio({
       path: 'alignment',
